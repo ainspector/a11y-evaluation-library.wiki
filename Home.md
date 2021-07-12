@@ -6,10 +6,10 @@
 
 ### Rules
 
-*** WIDGET 9
+#### WIDGET 9
 
-*** WIDGET 13
+#### WIDGET 13
 
-*** WIDGET 14
+#### WIDGET 14
 
 
