@@ -6,10 +6,12 @@
 
 ### Rules
 
-#### WIDGET 9
-
-#### WIDGET 13
-
-#### WIDGET 14
+|Rule ID |Description  | Changes|
+--- | --- | ---
+|WIDGET 9| Only one owner | Fixed bugs |
+|WIDGET 13|  |  |
+|WIDGET 15|  |  |
+|WIDGET 16|  |  |
+|WIDGET 17|  |  |
 
 
