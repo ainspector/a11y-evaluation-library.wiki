@@ -11,8 +11,9 @@
 |HTML 3 | Role restrictions on HTML elements | New rule related limiting the roles related to a specific HTML element based on the [W3C ARIA in HTML Specification](https://www.w3.org/TR/html-aria/).  |
 |WIDGET 8| Widget has required parent | Minor updates based on changes to WIDGET 9.  |
 |WIDGET 9| Widget has required children | Fixed bugs in identifying owned elements and supporting the aria-busy property in ARIA 1.2.  |
-|WIDGET 13| Role does not allow for accessible name | New rule that implements ARIA 1.2 requirements to not support an accessible name for some roles. |
+|WIDGET 13| Role does not allow an accessible name | New rule that implements ARIA 1.2 requirements to not support an accessible name for some roles. |
 |WIDGET 15| Role does not support use of a property or state | New requirements in ARIA 1.2 deprecate global properties and states, so some  |
 |WIDGET 16| Deprecated properties and states | New requirements in ARIA 1.2 deprecate the use of some properties or states on any roles. |
+|Widget 17| Web component on page| FAE cannot currently analyze web components for accessibility,so this will be a manual check| 
 
 
