@@ -8,6 +8,7 @@
 
 |Rule ID |Description  | Changes|
 --- | --- | ---
+|Control 11 | Unique submit buttons when multiple forms on the page | Fixing implementation bugs.  |
 |HTML 3 | Role restrictions on HTML elements | New rule related limiting the roles related to a specific HTML element based on the [W3C ARIA in HTML Specification](https://www.w3.org/TR/html-aria/).  |
 |WIDGET 8| Widget has required parent | Minor updates based on changes to WIDGET 9.  |
 |WIDGET 9| Widget has required children | Fixed bugs in identifying owned elements and supporting the aria-busy property in ARIA 1.2.  |
