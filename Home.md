@@ -1,4 +1,4 @@
-# Changes to the A11y Evaluation Library
+# Rule Updates and Additions to the A11y Evaluation Library
 
 ## Version 1.2
 
